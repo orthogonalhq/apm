@@ -37,9 +37,12 @@ export function Header({ authSlot, isLoggedIn }: { authSlot?: React.ReactNode; i
           {/* Logo */}
           <Link
             href="/"
-            className="font-mono font-semibold text-sm tracking-[0.12em] uppercase t-heading hover:text-accent transition-colors shrink-0 pr-4 border-r border-white/[0.06] mr-4"
+            aria-label="APM, a product of Orthogonal, home"
+            className="mr-4 flex shrink-0 items-center border-r border-white/[0.06] pr-4 font-mono text-white transition-colors hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
           >
-            APM
+            <span aria-hidden="true" className="text-2xl font-medium leading-none tracking-[-0.12em]">O°</span>
+            <span aria-hidden="true" className="mx-2.5 text-xl font-light leading-none t-ghost">/</span>
+            <span aria-hidden="true" className="text-xl font-semibold leading-none tracking-[-0.06em]">APM</span>
           </Link>
 
           {/* Nav links — desktop */}
